@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c \"import gymnasium, stable_baselines3, torch, numpy; print\\(''All imports OK''\\); import gymnasium as gym; env = gym.make\\(''BipedalWalker-v3''\\); print\\(''BipedalWalker-v3 OK''\\); env.close\\(\\)\")",
+      "Bash(pip --version)",
+      "Bash(python -m pip install swig)",
+      "Bash(python -m pip install \"gymnasium[box2d]\")",
+      "Bash(python -m pip install torch --index-url https://download.pytorch.org/whl/cpu)",
+      "Bash(python -m pip install stable-baselines3)",
+      "Bash(python -c \"import gymnasium as gym; import stable_baselines3; import torch; env = gym.make\\(''BipedalWalker-v3''\\); print\\(''All OK - BipedalWalker ready''\\); env.close\\(\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(timeout 60 python train.py)",
+      "WebSearch"
+    ]
+  }
+}
