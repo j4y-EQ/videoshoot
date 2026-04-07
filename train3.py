@@ -252,7 +252,7 @@ def build_dashboard(
 
     # Stats table
     st = Table(box=rbox.ROUNDED, expand=True, show_header=False, padding=(1, 4))
-    st.add_column("k", style="bold dim cyan", no_wrap=True, width=22)
+    st.add_column("k", style="bold bright_cyan", no_wrap=True, width=22)
     st.add_column("v", justify="right", no_wrap=True)
 
     st.add_row("Training Steps",  f"[bold white]{total_steps:,}[/]  [dim]/ {TOTAL_TIMESTEPS:,}[/]")
